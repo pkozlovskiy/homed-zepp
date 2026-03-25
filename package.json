@@ -1,0 +1,17 @@
+{
+  "name": "homed-zepp",
+  "version": "0.1.0",
+  "description": "HOMEd companion app for Zepp OS",
+  "main": "app.js",
+  "scripts": {
+    "build": "zpm build",
+    "dev": "zpm dev",
+    "preview": "zpm preview"
+  },
+  "author": "pako",
+  "license": "ISC",
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0",
+    "@zeppos/zeus-cli": "^1.8.2"
+  }
+}
